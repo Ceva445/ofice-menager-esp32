@@ -1,0 +1,2 @@
+SSID = "your WI-FI SSID"
+PASSWORD = "your WI-FI PASSWORD"

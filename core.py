@@ -11,6 +11,8 @@ tasks_list = [
     ('https://zwrotylm-kmkt.onrender.com/', 40),
     ('https://zwroty-stock-piatek.onrender.com/', 40),
     ('https://delivery-plus-piatek.onrender.com/delivery/', 40),
+    ('https://delivery-plus-piatek.onrender.com/delivery/api/remove-mismach-images-from-db/', 360),
+    ('https://delivery-plus-piatek.onrender.com/delivery/api/remove-mismach-images-from-gbucket/', 360),
     ('https://devices-tracker-piatek.onrender.com/', 40)
 ]
 

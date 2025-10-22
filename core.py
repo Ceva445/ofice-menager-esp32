@@ -7,14 +7,14 @@ import timer_menager  # тут лежать sync_time, sleep_if_needed і т.д.
 wdt = machine.WDT(timeout=60000)
 
 tasks_list = [
-    ('https://recive-stock-piatek.onrender.com/delivery-stock/', 40),
-    ('https://zwrotylm-kmkt.onrender.com/', 40),
-    ('https://zwroty-stock-piatek.onrender.com/', 40),
-    ('https://delivery-plus-piatek.onrender.com/delivery/', 40),
+    ('https://recive-stock-piatek.onrender.com/delivery-stock/2', 40),
+    ('https://zwrotylm-kmkt.onrender.com/2', 40),
+    ('https://zwroty-stock-piatek.onrender.com/2', 40),
+    ('https://delivery-plus-piatek.onrender.com/delivery/2', 40),
     ('https://delivery-plus-piatek.onrender.com/delivery/api/remove-mismach-images-from-db/', 360),
     ('https://delivery-plus-piatek.onrender.com/delivery/api/remove-mismach-images-from-gbucket/', 360),
-    ('https://devices-tracker-piatek.onrender.com/', 40),
-    ('https://ceva-szafa.onrender.com/2',40)
+    ('https://devices-tracker-piatek.onrender.com/2', 40),
+    ('https://ceva-szafa.onrender.com/2', 40)
 ]
 
 async def fetch_url(url, delay):

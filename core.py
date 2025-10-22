@@ -13,7 +13,8 @@ tasks_list = [
     ('https://delivery-plus-piatek.onrender.com/delivery/', 40),
     ('https://delivery-plus-piatek.onrender.com/delivery/api/remove-mismach-images-from-db/', 360),
     ('https://delivery-plus-piatek.onrender.com/delivery/api/remove-mismach-images-from-gbucket/', 360),
-    ('https://devices-tracker-piatek.onrender.com/', 40)
+    ('https://devices-tracker-piatek.onrender.com/', 40),
+    ('https://ceva-szafa.onrender.com/2',40)
 ]
 
 async def fetch_url(url, delay):
